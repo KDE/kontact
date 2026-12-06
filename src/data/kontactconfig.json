@@ -44,6 +44,7 @@
         "Description[tr]": "Varsayılan KDE Contact Bileşeni",
         "Description[ug]": "كۆڭۈلدىكى KDE Kontact بۆلىكى",
         "Description[uk]": "Типовий компонент Kontact KDE",
+        "Description[uz]": "Andoza KDE Kontact komponenti",
         "Description[zh_TW]": "預設 KDE Kontact 元件",
         "Icon": "kontact",
         "Name": "Kontact Configuration",
@@ -92,6 +93,7 @@
         "Name[tr]": "Kontact Yapılandırması",
         "Name[ug]": "Kontact سەپلىمە",
         "Name[uk]": "Налаштування Kontact",
+        "Name[uz]": "Kontact konfiguratsiyasi",
         "Name[zh_TW]": "Kontact 設定"
     },
     "X-KDE-Weight": 0
