@@ -2,63 +2,63 @@
 # Copyright (C) 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kontact\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-22 00:51+0000\n"
-"PO-Revision-Date: 2005-10-25 20:31+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: src/about/introduction_kontact.html:18
 #, kde-format
 msgid "Welcome to Kontact %1"
-msgstr ""
+msgstr "Kontact %1 ga xuş kelibsiz"
 
 #: src/about/introduction_kontact.html:19
 msgid ""
 "Kontact handles your e-mail, address book, calendar, to-do list and more."
 msgstr ""
+"Kontact e-poçtangiz, manzillar daftaringiz, taqviminğiz, vazifalar "
+"röyxatingiz va boşqalarni boşqaradi."
 
 #: src/about/introduction_kontact.html:36
 msgid "Skip this introduction"
-msgstr ""
+msgstr "Bu kirişni ötkazib yuboriş"
 
 #: src/about/loading_kontact.html:5
-#, fuzzy
-#| msgid "Loading Kontact..."
 msgid "Loading Kontact ..."
-msgstr "Kontact yuklanmoqda..."
+msgstr "Kontact yuklanmoqda ..."
 
 #: src/iconsidepane.cpp:270
-#, fuzzy, kde-format
-#| msgid "Show Icons"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Icons Only"
-msgstr "Nishonchalarni koʻrsatish"
+msgstr "Faqat belgiçalarni körsatiş"
 
 #: src/iconsidepane.cpp:274
 #, kde-format
 msgctxt "@info:status"
 msgid "Show sidebar items with icons and without text"
-msgstr ""
+msgstr "Yon panel elementlarini matnsiz, faqat belgiçalar bilan körsatiş"
 
 #: src/iconsidepane.cpp:275
 #, kde-format
@@ -66,19 +66,20 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose this option if you want the sidebar items to have icons without text."
 msgstr ""
+"Agar yon panel elementlari matnsiz belgiçalarga ega bölişini istasangiz, "
+"uşbu parametrni tanlang."
 
 #: src/iconsidepane.cpp:277
-#, fuzzy, kde-format
-#| msgid "Show Text"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Text Only"
-msgstr "Matnni koʻrsatish"
+msgstr "Faqat matnni körsatiş"
 
 #: src/iconsidepane.cpp:281
 #, kde-format
 msgctxt "@info:status"
 msgid "Show sidebar items with text and without icons"
-msgstr ""
+msgstr "Yon panel elementlarini belgiçalarsiz, faqat matn bilan körsatiş"
 
 #: src/iconsidepane.cpp:282
 #, kde-format
@@ -86,19 +87,20 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose this option if you want the sidebar items to have text without icons."
 msgstr ""
+"Agar yon panel elementlari belgiçalarsiz matnga ega bölişini istasangiz, "
+"uşbu parametrni tanlang."
 
 #: src/iconsidepane.cpp:284
-#, fuzzy, kde-format
-#| msgid "Show Icons"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Icons && Text"
-msgstr "Nishonchalarni koʻrsatish"
+msgstr "Belgiçalar && matnni körsatiş"
 
 #: src/iconsidepane.cpp:288
 #, kde-format
 msgctxt "@info:status"
 msgid "Show sidebar items with icons and text"
-msgstr ""
+msgstr "Yon panel elementlarini belgiçalar va matn bilan körsatiş"
 
 #: src/iconsidepane.cpp:289
 #, kde-format
@@ -106,78 +108,80 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose this option if you want the sidebar items to have icons and text."
 msgstr ""
+"Agar yon panel elementlari belgiçalar va matnga ega bölişini istasangiz, "
+"uşbu parametrni tanlang."
 
 #: src/iconsidepane.cpp:294
-#, fuzzy, kde-format
-#| msgid "Show Icons"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Big Icons"
-msgstr "Nishonchalarni koʻrsatish"
+msgstr "Katta belgiçalar"
 
 #: src/iconsidepane.cpp:298
-#, fuzzy, kde-format
-#| msgid "Show holidays"
+#, kde-format
 msgctxt "@info:status"
 msgid "Show large size sidebar icons"
-msgstr "Dam olish kunlarni koʻrsatish"
+msgstr "Katta ölçamli yon panel belgiçalarini körsatiş"
 
 #: src/iconsidepane.cpp:299
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose this option if you want the sidebar icons to be extra big."
 msgstr ""
+"Agar yon panel belgiçalari juda katta bölişini istasangiz, uşbu parametrni "
+"tanlang."
 
 #: src/iconsidepane.cpp:301
-#, fuzzy, kde-format
-#| msgid "Normal"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Normal Icons"
-msgstr "Oddiy"
+msgstr "Oddiy belgiçalar"
 
 #: src/iconsidepane.cpp:305
-#, fuzzy, kde-format
-#| msgid "Show holidays"
+#, kde-format
 msgctxt "@info:status"
 msgid "Show normal size sidebar icons"
-msgstr "Dam olish kunlarni koʻrsatish"
+msgstr "Oddiy ölçamli yon panel belgiçalarini körsatiş"
 
 #: src/iconsidepane.cpp:306
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose this option if you want the sidebar icons to be normal size."
 msgstr ""
+"Agar yon panel belgiçalari oddiy ölçamda bölişini istasangiz, uşbu "
+"parametrni tanlang."
 
 #: src/iconsidepane.cpp:308
-#, fuzzy, kde-format
-#| msgid "Show Icons"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Small Icons"
-msgstr "Nishonchalarni koʻrsatish"
+msgstr "Kiçik belgiçalar"
 
 #: src/iconsidepane.cpp:312
-#, fuzzy, kde-format
-#| msgid "Show holidays"
+#, kde-format
 msgctxt "@info:status"
 msgid "Show small size sidebar icons"
-msgstr "Dam olish kunlarni koʻrsatish"
+msgstr "Kiçik ölçamli yon panel belgiçalarini körsatiş"
 
 #: src/iconsidepane.cpp:313
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose this option if you want the sidebar icons to be extra small."
 msgstr ""
+"Agar yon panel belgiçalari juda kiçik bölişini istasangiz, uşbu parametrni "
+"tanlang."
 
 #: src/iconsidepane.cpp:315
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Sidebar"
-msgstr ""
+msgstr "Yon panelni yaşiriş"
 
 #: src/iconsidepane.cpp:318
 #, kde-format
 msgctxt "@info:status"
 msgid "Hide the icon sidebar"
-msgstr ""
+msgstr "Belgiçali yon panelni yaşiriş"
 
 #: src/iconsidepane.cpp:319
 #, kde-format
@@ -185,12 +189,14 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose this option if you want to hide the icon sidebar. Press F9 to unhide."
 msgstr ""
+"Agar belgiçali yon panelni yaşirişni istasangiz, uşbu parametrni tanlang. "
+"Qayta körsatiş uçun F9 ni bosing."
 
 #: src/kcmkontact.cpp:39
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select the initial plugin to use on each start"
-msgstr ""
+msgstr "Har safar işga tuşganda işlatiladigan boşlanğiç plaginni tanlang"
 
 #: src/kcmkontact.cpp:41
 #, kde-format
@@ -200,25 +206,28 @@ msgid ""
 "each time Kontact is started. Otherwise, Kontact will restore the last "
 "active plugin from the previous usage."
 msgstr ""
+"Kontact har safar işga tuşirilganda boşlanğiç plagin sifatida işlatilişi "
+"uçun uşbu oçiladigan röyxatdan plaginni tanlang. Aks holda, Kontact oldingi "
+"foydalanişdagi sönggi faol plaginni tiklaydi."
 
 #. i18n: ectx: tooltip, entry (ActivePlugin), group (View)
 #. i18n: ectx: whatsthis, entry (ActivePlugin), group (View)
 #: src/kontact.kcfg:7 src/kontact.kcfg:8
 #, kde-format
 msgid "The currently active plugin"
-msgstr ""
+msgstr "Hozirda faol plagin"
 
 #. i18n: ectx: label, entry (ForceStartupPlugin), group (View)
 #: src/kontact.kcfg:12
 #, kde-format
 msgid "Always start with plugin:"
-msgstr ""
+msgstr "Har doim şu plagin bilan boşlaş:"
 
 #. i18n: ectx: tooltip, entry (ForceStartupPlugin), group (View)
 #: src/kontact.kcfg:13
 #, kde-format
 msgid "Set the initial plugin on each start"
-msgstr ""
+msgstr "Har safar işga tuşganda boşlanğiç plaginni örnatiş"
 
 #. i18n: ectx: whatsthis, entry (ForceStartupPlugin), group (View)
 #: src/kontact.kcfg:14
@@ -227,20 +236,21 @@ msgid ""
 "Usually Kontact will come up with the plugin used before shutdown. Check "
 "this box if you would like the specified plugin to come up on start instead."
 msgstr ""
+"Odatda Kontact yopilişidan oldin işlatilgan plagin bilan oçiladi. Agar "
+"buning örniga belgilangan plagin oçilişini istasangiz, uşbu katakçani "
+"belgilang."
 
 #. i18n: ectx: label, entry (SideBarOpen), group (View)
 #: src/kontact.kcfg:20
-#, fuzzy, kde-format
-#| msgid "View &Contact"
+#, kde-format
 msgid "Show the Kontact component sidebar"
-msgstr "&Aloqani koʻrish"
+msgstr "Kontact komponentlari yon panelini körsatiş"
 
 #. i18n: ectx: tooltip, entry (SideBarOpen), group (View)
 #: src/kontact.kcfg:21
-#, fuzzy, kde-format
-#| msgid "View &Contact"
+#, kde-format
 msgid "Show/Hide the Kontact component sidebar"
-msgstr "&Aloqani koʻrish"
+msgstr "Kontact komponentlari yon panelini körsatiş/yaşiriş"
 
 #. i18n: ectx: whatsthis, entry (SideBarOpen), group (View)
 #: src/kontact.kcfg:22
@@ -250,248 +260,240 @@ msgid ""
 "sidebar. Uncheck this box to hide the component sidebar. Note that the F9 "
 "key will hide/show the component sidebar."
 msgstr ""
+"Ekran joyini tejaş uçun Kontact komponentlari yon panelini yaşirişni "
+"tanlaşingiz mumkin. Komponentlar yon panelini yaşiriş uçun uşbu katakçadan "
+"belgini olib taşlang. Eʼtibor bering, F9 tugmasi komponentlar yon panelini "
+"yaşiradi/körsatadi."
 
 #. i18n: ectx: Menu (file)
 #: src/kontactui.rc:6
 #, kde-format
 msgid "&File"
-msgstr ""
+msgstr "&Fayl"
 
 #. i18n: ectx: Menu (view)
 #: src/kontactui.rc:14
 #, kde-format
 msgid "&View"
-msgstr ""
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (settings)
 #: src/kontactui.rc:20
-#, fuzzy, kde-format
-#| msgid "Meeting"
+#, kde-format
 msgid "&Settings"
-msgstr "Uchrashuv"
+msgstr "&Moslamalar"
 
 #. i18n: ectx: Menu (help)
 #: src/kontactui.rc:33
 #, kde-format
 msgid "&Help"
-msgstr ""
+msgstr "&Yordam"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/kontactui.rc:40
 #, kde-format
 msgid "Main Toolbar"
-msgstr ""
+msgstr "Asosiy asboblar paneli"
 
 #. i18n: ectx: ToolBar (navigatorToolBar)
 #: src/kontactui.rc:46
 #, kde-format
 msgid "Navigator"
-msgstr ""
+msgstr "Navigator"
 
 #: src/main.cpp:99
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start with a specific Kontact module"
-msgstr ""
+msgstr "Maʼlum bir Kontact moduli bilan boşlaş"
 
 #: src/main.cpp:99
 #, kde-format
 msgctxt "@info:shell"
 msgid "Module"
-msgstr ""
+msgstr "Modul"
 
 #: src/main.cpp:100
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start in iconified (minimized) mode"
-msgstr ""
+msgstr "Belgiçaga yiğilgan (minimallaştirilgan) rejimda boşlaş"
 
 #: src/main.cpp:101
 #, kde-format
 msgctxt "@info:shell"
 msgid "List all possible modules and exit"
-msgstr ""
+msgstr "Barça mumkin bölgan modullarni röyxatlaş va çiqiş"
 
 #: src/main.cpp:157 src/mainwindow.cpp:979
-#, fuzzy, kde-format
-#| msgid "Kontact"
+#, kde-format
 msgctxt "@info/plain"
 msgid "Kontact"
 msgstr "Kontact"
 
 #: src/main.cpp:159
-#, fuzzy, kde-format
-#| msgid "KDE personal information manager"
+#, kde-format
 msgctxt "@info/plain"
 msgid "KDE personal information manager"
-msgstr "KDE uchun shaxsiy maʼlumot boshqaruvchisi"
+msgstr "KDE şaxsiy maʼlumotlar menejeri"
 
 #: src/main.cpp:161
-#, fuzzy, kde-format
-#| msgid "(c) 2004 Tobias Koenig"
+#, kde-format
 msgctxt "@info/plain"
 msgid "Copyright © 2001–%1 Kontact authors"
-msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
+msgstr "Mualliflik huquqi © 2001–%1 Kontact mualliflari"
 
 #: src/main.cpp:165
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
-msgstr ""
+msgstr "Allen Winter"
 
 #: src/main.cpp:166
 #, kde-format
 msgctxt "@info:credit"
 msgid "Rafael Fernández López"
-msgstr ""
+msgstr "Rafael Fernández López"
 
 #: src/main.cpp:167
 #, kde-format
 msgctxt "@info:credit"
 msgid "Daniel Molkentin"
-msgstr ""
+msgstr "Daniel Molkentin"
 
 #: src/main.cpp:168
 #, kde-format
 msgctxt "@info:credit"
 msgid "Don Sanders"
-msgstr ""
+msgstr "Don Sanders"
 
 #: src/main.cpp:169
-#, fuzzy, kde-format
-#| msgid "(c), 2003 Cornelius Schumacher"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Cornelius Schumacher"
-msgstr "(C), 2003 Kornelius Shumaher (Cornelius Schumacher)"
+msgstr "Cornelius Schumacher"
 
 #: src/main.cpp:170
-#, fuzzy, kde-format
-#| msgid "(c) 2004 Tobias Koenig"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Tobias König"
-msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
+msgstr "Tobias König"
 
 #: src/main.cpp:171
 #, kde-format
 msgctxt "@info:credit"
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: src/main.cpp:172
 #, kde-format
 msgctxt "@info:credit"
 msgid "Ingo Klöcker"
-msgstr ""
+msgstr "Ingo Klöcker"
 
 #: src/main.cpp:173
 #, kde-format
 msgctxt "@info:credit"
 msgid "Sven Lüppken"
-msgstr ""
+msgstr "Sven Lüppken"
 
 #: src/main.cpp:174
 #, kde-format
 msgctxt "@info:credit"
 msgid "Zack Rusin"
-msgstr ""
+msgstr "Zack Rusin"
 
 #: src/main.cpp:175
 #, kde-format
 msgctxt "@info:credit"
 msgid "Matthias Hoelzer-Kluepfel"
-msgstr ""
+msgstr "Matthias Hoelzer-Kluepfel"
 
 #: src/main.cpp:175
-#, fuzzy, kde-format
-#| msgid "Original Author"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Original Author"
-msgstr "Birinchi muallif"
+msgstr "Birinçi muallif"
 
 #: src/main.cpp:176
 #, kde-format
 msgctxt "@info:credit"
 msgid "Torgny Nyblom"
-msgstr ""
+msgstr "Torgny Nyblom"
 
 #: src/main.cpp:176
 #, kde-format
 msgctxt "@info:credit"
 msgid "Git Migration"
-msgstr ""
+msgstr "Git migratsiyasi"
 
 #: src/mainwindow.cpp:276
-#, fuzzy, kde-format
-#| msgid " Initializing..."
+#, kde-format
 msgctxt "@info:status"
 msgid " Initializing..."
-msgstr " Ishga tayyorlanmoqda..."
+msgstr " Işga tuşirilmoqda..."
 
 #: src/mainwindow.cpp:309
-#, fuzzy, kde-format
-#| msgid "New"
+#, kde-format
 msgctxt "@title:menu create new pim items (message,calendar,to-do,etc.)"
 msgid "New"
 msgstr "Yangi"
 
 #: src/mainwindow.cpp:314
-#, fuzzy, kde-format
-#| msgid "Configure Kontact..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Kontact..."
-msgstr "Kontact moslamasi"
+msgstr "Kontact ni sozlaş..."
 
 #: src/mainwindow.cpp:315
-#, fuzzy, kde-format
-#| msgid "Configure Kontact..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Configure Kontact"
-msgstr "Kontact moslamasi"
+msgstr "Kontact ni sozlaş"
 
 #: src/mainwindow.cpp:316
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "You will be presented with a dialog where you can configure Kontact."
-msgstr ""
+msgstr "Sizga Kontact ni sozlaşingiz mumkin bölgan muloqot oynasi körsatiladi."
 
 #: src/mainwindow.cpp:320
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Kontact Introduction"
-msgstr ""
+msgstr "&Kontact kiriş"
 
 #: src/mainwindow.cpp:321
-#, fuzzy, kde-format
-#| msgid "View &Contact"
+#, kde-format
 msgctxt "@info:status"
 msgid "Show the Kontact Introduction page"
-msgstr "&Aloqani koʻrish"
+msgstr "Kontact kiriş sahifasini körsatiş"
 
 #: src/mainwindow.cpp:322
-#, fuzzy, kde-format
-#| msgid "View &Contact"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose this option to see the Kontact Introduction page."
-msgstr "&Aloqani koʻrish"
+msgstr "Kontact kiriş sahifasini köriş uçun uşbu parametrni tanlang."
 
 #: src/mainwindow.cpp:326
-#, fuzzy, kde-format
-#| msgid "Show birthdays"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Show the Kontact Sidebar"
-msgstr "Tugʻilgan kunlarni koʻrsatish"
+msgstr "Kontact yon panelini körsatiş"
 
 #: src/mainwindow.cpp:327
 #, kde-format
 msgctxt "@info:status"
 msgid "Hide/Show Kontact's component sidebar"
-msgstr ""
+msgstr "Kontact komponentlari yon panelini yaşiriş/körsatiş"
 
 #: src/mainwindow.cpp:330
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Allows you to show or hide the Kontact component sidebar as desired."
 msgstr ""
+"Kontact komponentlari yon panelini xohişingizga köra körsatiş yoki yaşiriş "
+"imkonini beradi."
 
 #: src/mainwindow.cpp:367
 #, kde-format
@@ -499,1314 +501,85 @@ msgctxt "@info"
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
+"Bu menyu panelini butunlay yaşiradi. Uni %1 tugmasini bosib qayta "
+"körsatişingiz mumkin."
 
 #: src/mainwindow.cpp:370
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
-msgstr ""
+msgstr "Menyu panelini yaşiriş"
 
 #. i18nc( "@info:status", "Plugin %1", plugin->title() ) );
 #: src/mainwindow.cpp:562
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Switch to plugin %1"
-msgstr ""
+msgstr "%1 plaginiga ötiş"
 
 #: src/mainwindow.cpp:632
 #, kde-format
 msgctxt "@info:status"
 msgid "Application is running standalone. Foregrounding..."
-msgstr ""
+msgstr "Ilova mustaqil işlamoqda. Oldinga çiqarilmoqda..."
 
 #: src/mainwindow.cpp:648
 #, kde-format
 msgctxt "@info"
 msgid "Cannot load part for %1."
-msgstr ""
+msgstr "%1 uçun qismni yuklab bölmadi."
 
 #: src/mainwindow.cpp:717
-#, fuzzy, kde-format
-#| msgctxt "Plugin dependent window title"
-#| msgid "%1 - Kontact"
+#, kde-format
 msgctxt "@title:window Plugin dependent window title"
 msgid "%1 - Kontact"
 msgstr "%1 - Kontact"
 
 #: src/mainwindow.cpp:980
-#, fuzzy, kde-format
-#| msgid "The KDE Personal Information Management Suite"
+#, kde-format
 msgctxt "@info/plain"
 msgid "The KDE Personal Information Management Suite."
-msgstr "KDE uchun shaxsiy maʼlumot boshqaruvchisi"
+msgstr "KDE şaxsiy maʼlumotlarni boşqariş töplami."
 
 #: src/mainwindow.cpp:985
 #, kde-format
 msgctxt "@info/plain"
 msgid "Read Manual"
-msgstr ""
+msgstr "Qöllanmani öqiş"
 
 #: src/mainwindow.cpp:986
 #, kde-format
 msgctxt "@info/plain"
 msgid "Learn more about Kontact and its components"
-msgstr ""
+msgstr "Kontact va uning komponentlari haqida köproq bilib oliş"
 
 #: src/mainwindow.cpp:989
 #, kde-format
 msgctxt "@info/plain"
 msgid "Visit Kontact Website"
-msgstr ""
+msgstr "Kontact veb-saytiga taşrif buyuriş"
 
 #: src/mainwindow.cpp:990
 #, kde-format
 msgctxt "@info/plain"
 msgid "Access online resources and tutorials"
-msgstr ""
+msgstr "Onlayn resurslar va öquv qöllanmalariga kiriş"
 
 #: src/mainwindow.cpp:993
 #, kde-format
 msgctxt "@info/plain"
 msgid "Setup your Accounts"
-msgstr ""
+msgstr "Hisoblaringizni sozlaş"
 
 #: src/mainwindow.cpp:994
 #, kde-format
 msgctxt "@info/plain"
 msgid "Prepare Kontact for use"
-msgstr ""
+msgstr "Kontact ni foydalanişga tayyorlaş"
 
 #: src/mainwindow.cpp:1020
 #, kde-format
 msgctxt "@info:status"
 msgid "Sidebar is hidden. Show the sidebar again using the %1 key."
 msgstr ""
-
-#, fuzzy
-#~| msgid "(c), 2003 Cornelius Schumacher"
-#~ msgid "Cornelius Schumacher"
-#~ msgstr "(C), 2003 Kornelius Shumaher (Cornelius Schumacher)"
-
-#, fuzzy
-#~| msgid "KDE Kontact"
-#~ msgctxt "@title"
-#~ msgid "KDE Kontact"
-#~ msgstr "KDE Kontact"
-
-#, fuzzy
-#~| msgid "(c), 2003 Cornelius Schumacher"
-#~ msgctxt "@info:credit"
-#~ msgid "(c), 2003 Cornelius Schumacher"
-#~ msgstr "(C), 2003 Kornelius Shumaher (Cornelius Schumacher)"
-
-#, fuzzy
-#~| msgid "Plugin Developer"
-#~ msgctxt "@info:credit"
-#~ msgid "Developer"
-#~ msgstr "Plagin tuzuvchi"
-
-#, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
-#~ msgctxt "@info:credit"
-#~ msgid "Tobias Koenig"
-#~ msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
-
-#, fuzzy
-#~| msgid "About Kontact"
-#~ msgctxt "@title:window"
-#~ msgid "About Kontact"
-#~ msgstr "Kontact haqida"
-
-#, fuzzy
-#~| msgid "Version %1</p>"
-#~ msgid "Version %1"
-#~ msgstr "Versiya %1</p>"
-
-#~ msgid "<p><b>Authors:</b></p>"
-#~ msgstr "<p><b>Mualliflar:</b></p>"
-
-#~ msgid "<p><b>Thanks to:</b></p>"
-#~ msgstr "<p><b>Minnatdorchilik:</b></p>"
-
-#~ msgid "<p><b>Translators:</b></p>"
-#~ msgstr "<p><b>Tarjimonlar:</b></p>"
-
-#~ msgid "%1 License"
-#~ msgstr "%1 litsenziyasi"
-
-#~ msgid "kontactsummary"
-#~ msgstr "kontactsummary"
-
-#~ msgid "KDE Kontact Summary"
-#~ msgstr "KDE Kontact hisoboti"
-
-#~ msgid "(c), 2004 Tobias Koenig"
-#~ msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
-
-#, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
-#~ msgid "Tobias Koenig"
-#~ msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
-
-#~ msgid "&Configure Summary View..."
-#~ msgstr "Hisobot koʻrinishini &moslash"
-
-#, fuzzy
-#~| msgid "&Configure Summary View..."
-#~ msgid "Configure the summary view"
-#~ msgstr "Hisobot koʻrinishini &moslash"
-
-#~ msgid "Summary for %1"
-#~ msgstr "%1 uchun hisobot"
-
-#~ msgid "What's next?"
-#~ msgstr "Navbatda nima?"
-
-#, fuzzy
-#~| msgid "All"
-#~ msgctxt "@action:inmenu sync everything"
-#~ msgid "All"
-#~ msgstr "Hammasi"
-
-#, fuzzy
-#~| msgid "All"
-#~ msgctxt "sync everything"
-#~ msgid "All"
-#~ msgstr "Hammasi"
-
-#~ msgid "Kontact Summary"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~| msgid "(C) 2001-2004 The Kontact developers"
-#~ msgid "(c) 2003-2016 The Kontact developers"
-#~ msgstr "(C) 2001-2004, Kontact tuzuvchilari"
-
-#, fuzzy
-#~| msgid "KDE Kontact"
-#~ msgctxt "@item:intext"
-#~ msgid "KDE Kontact"
-#~ msgstr "KDE Kontact"
-
-#, fuzzy
-#~| msgid "&Tip of the Day"
-#~ msgctxt "@action:inmenu"
-#~ msgid "&Tip of the Day"
-#~ msgstr "&Kun maslahati"
-
-#, fuzzy
-#~| msgid "New Message..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Feed..."
-#~ msgstr "Yangi xabar"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Contact..."
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Contact Group..."
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync Contacts"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Choose this option to synchronize your groupware contacts."
-#~ msgstr "&Aloqani koʻrish"
-
-#~ msgid "kcmkmailsummary"
-#~ msgstr "kcmkmailsummary"
-
-#, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
-#~ msgid "Copyright © 2004–2010 Tobias Koenig"
-#~ msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
-
-#, fuzzy
-#~| msgid "New Message..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Message..."
-#~ msgstr "Yangi xabar"
-
-#, fuzzy
-#~| msgid "Send &Mail"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync Mail"
-#~ msgstr "Xat &joʻnatish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Choose this option to synchronize your groupware email."
-#~ msgstr "&Aloqani koʻrish"
-
-#~ msgid "New Messages"
-#~ msgstr "Yangi xabarlar"
-
-#~ msgctxt "%1: number of unread messages %2: total number of messages"
-#~ msgid "%1 / %2"
-#~ msgstr "%1 / %2"
-
-#, fuzzy
-#~| msgid "kcmkorgsummary"
-#~ msgid "kcmknotessummary"
-#~ msgstr "kcmkorgsummary"
-
-#, fuzzy
-#~ msgid "Notes Summary Configuration Dialog"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~| msgid "Maintainer"
-#~ msgid "Laurent Montel"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu create new popup note"
-#~ msgid "&New"
-#~ msgstr "Yangi"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Edit..."
-#~ msgstr "Yangi vazifa"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Rename..."
-#~ msgstr "Nomini oʻzgartirish"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Delete"
-#~ msgstr "Tanlangan"
-
-#, fuzzy
-#~| msgid "Select Components..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "Print Selected Notes..."
-#~ msgstr "Komponentlarni tanlash"
-
-#, fuzzy
-#~| msgid "Select Components..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "Print Preview Selected Notes..."
-#~ msgstr "Komponentlarni tanlash"
-
-#, fuzzy
-#~| msgid "Select Components..."
-#~ msgid "Preferences KNotes..."
-#~ msgstr "Komponentlarni tanlash"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@title:window"
-#~ msgid "Print Popup Notes"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~ msgid "Create new note"
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~| msgid "Confirm Delete"
-#~ msgctxt "@title:window"
-#~ msgid "Confirm Delete"
-#~ msgstr "Oʻchirishni tasdiqlash"
-
-#, fuzzy
-#~ msgctxt "@title:window"
-#~ msgid "Rename Popup Note"
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~| msgid "Name:"
-#~ msgctxt "@label:textbox"
-#~ msgid "New Name:"
-#~ msgstr "Nomi:"
-
-#, fuzzy
-#~| msgid "New Note..."
-#~ msgid "Show Note..."
-#~ msgstr "Yangi yozma xotira"
-
-#, fuzzy
-#~| msgid "Meeting"
-#~ msgid "Settings"
-#~ msgstr "Uchrashuv"
-
-#, fuzzy
-#~ msgid "&Edit"
-#~ msgstr "Yangi vazifa"
-
-#, fuzzy
-#~| msgid "New Note..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Popup Note..."
-#~ msgstr "Yangi yozma xotira"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@title"
-#~ msgid "KNotes"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@title"
-#~ msgid "Popup Notes"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
-#~ msgctxt "@info:credit"
-#~ msgid "Copyright © 2003–2014 Kontact authors"
-#~ msgstr "(C) 2004, Tobias Kyonik (Tobias Koenig)"
-
-#, fuzzy
-#~| msgid "Maintainer"
-#~ msgctxt "@info:credit"
-#~ msgid "Laurent Montel"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~| msgid "Maintainer"
-#~ msgctxt "@info:credit"
-#~ msgid "Current Maintainer"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~| msgid "Maintainer"
-#~ msgctxt "@info:credit"
-#~ msgid "Previous Maintainer"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~| msgid "Meeting"
-#~ msgctxt "@item"
-#~ msgid "Meeting"
-#~ msgstr "Uchrashuv"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@item"
-#~ msgid "Note: %1"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "New Note..."
-#~ msgctxt "@item"
-#~ msgid "New Note"
-#~ msgstr "Yangi yozma xotira"
-
-#, fuzzy
-#~| msgid ""
-#~| "From: %1\n"
-#~| "To: %2\n"
-#~| "Subject: %3"
-#~ msgctxt "@item"
-#~ msgid ""
-#~ "From: %1\n"
-#~ "To: %2\n"
-#~ "Subject: %3"
-#~ msgstr ""
-#~ "Kimdan: %1\n"
-#~ "Kimga: %2\n"
-#~ "Mavzu: %3"
-
-#, fuzzy
-#~| msgid "Mail: %1"
-#~ msgctxt "@item"
-#~ msgid "Mail: %1"
-#~ msgstr "Xat: %1"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@title:window"
-#~ msgid "Show Popup Note"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@title:window"
-#~ msgid "Edit Popup Note"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "Name:"
-#~ msgctxt "@label popup note name"
-#~ msgid "Name:"
-#~ msgstr "Nomi:"
-
-#, fuzzy
-#~| msgid "Select Components..."
-#~ msgid "Search notes..."
-#~ msgstr "Komponentlarni tanlash"
-
-#, fuzzy
-#~| msgid "Select Components..."
-#~ msgid "Search notes...<%1>"
-#~ msgstr "Komponentlarni tanlash"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgid "Popup Notes"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "New Note..."
-#~ msgid "Modify Note..."
-#~ msgstr "Yangi yozma xotira"
-
-#, fuzzy
-#~ msgid "Delete Note..."
-#~ msgstr "Uchrashuvlar"
-
-#, fuzzy
-#~ msgid "Read Popup Note: \"%1\""
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~ msgid "Show Upcoming Events Starting"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show events for today only"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgid "&Today only"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~ msgid "Show events starting within the next month"
-#~ msgstr "Kelasi bir kun ichida hech qanday uchrashuv rejalashtirilmagan"
-
-#, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
-#~ msgid "1 day"
-#~ msgstr "1 kunda"
-
-#, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
-#~ msgctxt "days to show in summary"
-#~ msgid " days"
-#~ msgstr "1 kunda"
-
-#, fuzzy
-#~| msgid "Show birthdays"
-#~ msgid "Show &birthdays"
-#~ msgstr "Tugʻilgan kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show &anniversaries"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show Text"
-#~ msgid "Show &my events only"
-#~ msgstr "Matnni koʻrsatish"
-
-#, fuzzy
-#~ msgid "No upcoming events starting within the next day"
-#~ msgid_plural "No upcoming events starting within the next %1 days"
-#~ msgstr[0] "Kelasi bir kun ichida hech qanday uchrashuv rejalashtirilmagan"
-
-#, fuzzy
-#~ msgid "&Edit Appointment..."
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~ msgid "&Delete Appointment"
-#~ msgstr "Uchrashuvlar"
-
-#, fuzzy
-#~ msgid "Edit Event: \"%1\""
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~| msgid "New Journal..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Journal..."
-#~ msgstr "Yangi kundalik"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new journal"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "New Journal..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync Journal"
-#~ msgstr "Yangi kundalik"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware journal"
-#~ msgstr "&Aloqani koʻrish"
-
-#~ msgid " day"
-#~ msgid_plural " days"
-#~ msgstr[0] "1 kunda"
-
-#, fuzzy
-#~| msgid "New Event..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Event..."
-#~ msgstr "Yangi hodisa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new event"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync Calendar"
-#~ msgstr "Kalendar"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware calendar"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgctxt "the appointment is today"
-#~ msgid "Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Tomorrow"
-#~ msgctxt "the appointment is tomorrow"
-#~ msgid "Tomorrow"
-#~ msgstr "Ertaga"
-
-#, fuzzy
-#~ msgid "in 1 day"
-#~ msgid_plural "in %1 days"
-#~ msgstr[0] "1 kunda"
-
-#~ msgid "now"
-#~ msgstr "darhol"
-
-#, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
-#~ msgid "all day"
-#~ msgstr "1 kunda"
-
-#~ msgctxt "Time from - to"
-#~ msgid "%1 - %2"
-#~ msgstr "%1 - %2"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "next occurrence"
-#~ msgid "Next: %1"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~| msgid "New To-do..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New To-do..."
-#~ msgstr "Yangi vazifa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new to-do"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync To-do List"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware to-do list"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Choose this option to synchronize your groupware to-do list."
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show To-dos Due"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show To-dos due today only"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Show To-dos due within the next month"
-#~ msgstr "Kelasi bir kun ichida hech qanday maxsus kun yoʻq"
-
-#, fuzzy
-#~ msgid "Hide completed To-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "&Completed"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Hide overdue To-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show &my To-dos only"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Pending To-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgctxt "the to-do is due today"
-#~ msgid "Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Tomorrow"
-#~ msgctxt "the to-do is due tomorrow"
-#~ msgid "Tomorrow"
-#~ msgstr "Ertaga"
-
-#, fuzzy
-#~ msgid "1 day ago"
-#~ msgid_plural "%1 days ago"
-#~ msgstr[0] "1 kunda"
-
-#, fuzzy
-#~ msgid "No pending to-dos due within the next day"
-#~ msgid_plural "No pending to-dos due within the next %1 days"
-#~ msgstr[0] "Kelasi bir kun ichida hech qanday maxsus kun yoʻq"
-
-#, fuzzy
-#~ msgid "&Edit To-do..."
-#~ msgstr "Yangi vazifa"
-
-#, fuzzy
-#~ msgctxt "the to-do starts today"
-#~ msgid "starts today"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgctxt "the to-do is completed"
-#~ msgid "completed"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Special Dates Summary Configuration"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~ msgid "Show Special Dates Starting"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show special occasions for today only"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show special occasions starting within the next month"
-#~ msgstr "Kelasi bir kun ichida hech qanday uchrashuv rejalashtirilmagan"
-
-#, fuzzy
-#~ msgid "Show birthdays from your calendar"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show anniversaries from your calendar"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Show holidays from your calendar"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show special occasions from your calendar"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show s&pecial occasions"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Show birthdays"
-#~ msgid "Show birthdays from your address book"
-#~ msgstr "Tugʻilgan kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show birthdays"
-#~ msgid "Show birth&days"
-#~ msgstr "Tugʻilgan kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show anniversaries from your address book"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show anni&versaries"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Upcoming Special Dates"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgctxt "the special day is today"
-#~ msgid "Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Tomorrow"
-#~ msgctxt "the special day is tomorrow"
-#~ msgid "Tomorrow"
-#~ msgstr "Ertaga"
-
-#~ msgid "Holiday"
-#~ msgstr "Dam olish"
-
-#, fuzzy
-#~ msgid "one year"
-#~ msgid_plural "%1 years"
-#~ msgstr[0] "bir yil"
-
-#, fuzzy
-#~ msgid "No special dates within the next 1 day"
-#~ msgid_plural "No special dates pending within the next %1 days"
-#~ msgstr[0] "Kelasi bir kun ichida hech qanday maxsus kun yoʻq"
-
-#~ msgid "Send &Mail"
-#~ msgstr "Xat &joʻnatish"
-
-#~ msgid "View &Contact"
-#~ msgstr "&Aloqani koʻrish"
-
-#~ msgid "Mail to:\"%1\""
-#~ msgstr "Xat yozish: \"%1\""
-
-#, fuzzy
-#~ msgid "Kontact Special Dates Summary"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~| msgid "Maintainer"
-#~ msgid "Current Maintainer"
-#~ msgstr "Taʼminlovchi"
-
-#, fuzzy
-#~| msgid "New Messages"
-#~ msgctxt "@action:inmenu"
-#~ msgid "New KJots Page"
-#~ msgstr "Yangi xabarlar"
-
-#, fuzzy
-#~| msgid "New Messages"
-#~ msgctxt "@action:inmenu"
-#~ msgid "New KJots Book"
-#~ msgstr "Yangi xabarlar"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new feed"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new contact group"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware contacts"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new jots page"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new jots book"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new mail message"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware mail"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "New Article..."
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Article..."
-#~ msgstr "Yangi maqola"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new Usenet article"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~ msgctxt "@info:status"
-#~ msgid "Create a new popup note"
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@info:status"
-#~ msgid "Edit popup note"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~ msgctxt "@info:status"
-#~ msgid "Rename popup note"
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~ msgctxt "@info:status"
-#~ msgid "Delete popup note"
-#~ msgstr "Uchrashuvlar"
-
-#, fuzzy
-#~| msgid "Notes"
-#~ msgctxt "@info:status"
-#~ msgid "Print popup note"
-#~ msgstr "Yozma xotira"
-
-#, fuzzy
-#~ msgctxt "@info:status"
-#~ msgid "Create new popup note"
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~ msgid "kcmapptsummary"
-#~ msgstr "kcmsdsummary"
-
-#, fuzzy
-#~ msgid "kcmtodosummary"
-#~ msgstr "kcmsdsummary"
-
-#, fuzzy
-#~| msgid "New Task"
-#~ msgctxt "@action:inmenu"
-#~ msgid "New Task"
-#~ msgstr "Yangi vazifa"
-
-#, fuzzy
-#~| msgid "New Contact..."
-#~ msgctxt "@info:status"
-#~ msgid "Create a new time tracker"
-#~ msgstr "Yangi aloqa"
-
-#, fuzzy
-#~ msgid "Planner Summary Configuration Dialog"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgctxt "today"
-#~ msgid "Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Tomorrow"
-#~ msgctxt "tomorrow"
-#~ msgid "Tomorrow"
-#~ msgstr "Ertaga"
-
-#, fuzzy
-#~ msgid "No appointments pending within the next day"
-#~ msgid_plural "No appointments pending within the next %1 days"
-#~ msgstr[0] "Kelasi bir kun ichida hech qanday uchrashuv rejalashtirilmagan"
-
-#, fuzzy
-#~ msgid "Edit Appointment: \"%1\""
-#~ msgstr "Uchrashuvni tahrirlash: \"%1\""
-
-#, fuzzy
-#~| msgid "One day"
-#~ msgctxt "to-do due today"
-#~ msgid "due today"
-#~ msgstr "Bir kun"
-
-#, fuzzy
-#~ msgctxt "to-do is completed"
-#~ msgid "completed"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Planner Summary Configuration"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~ msgid "General Configuration"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show recurrence icon"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show reminder icon"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Underline links in descriptions"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Underline links"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show to-dos in the summary"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show holidays"
-#~ msgid "Show To-dos in planner"
-#~ msgstr "Dam olish kunlarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Show special dates in the summary"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show special dates in planner"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show Calendar Events"
-#~ msgstr "Kalendar"
-
-#, fuzzy
-#~ msgid "To-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Hide completed to-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Hide unstarted to-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Hide in-progress to-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Hide overdue to-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~ msgid "Special Dates"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show these Special Dates"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Show birthdays"
-#~ msgid "Show birthdays from address book"
-#~ msgstr "Tugʻilgan kunlarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show anniversaries from address book"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~ msgid "Show holidays from calendar"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~ msgid "Show special occasions from calendar"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Summary"
-#~ msgid "Planner Summary"
-#~ msgstr "Hisobot"
-
-#, fuzzy
-#~| msgid "Kontact Summary"
-#~ msgid "Kontact Planner Summary"
-#~ msgstr "Kontact hisoboti"
-
-#, fuzzy
-#~ msgid "Active Calendar"
-#~ msgstr "Kalendar"
-
-#, fuzzy
-#~ msgid "Default Calendar"
-#~ msgstr "Kalendar"
-
-#, fuzzy
-#~| msgid "Show birthdays"
-#~ msgid "Birthdays"
-#~ msgstr "Tugʻilgan kunlarni koʻrsatish"
-
-#~ msgid "kcmsdsummary"
-#~ msgstr "kcmsdsummary"
-
-#~ msgid "No Notes Available"
-#~ msgstr "Hech narsa yoʻq"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Sync Popup Notes"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:status"
-#~ msgid "Synchronize groupware notes"
-#~ msgstr "&Aloqani koʻrish"
-
-#, fuzzy
-#~| msgid "View &Contact"
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Choose this option to synchronize your groupware notes."
-#~ msgstr "&Aloqani koʻrish"
-
-#~ msgid "(c) 2003 The Kontact developers"
-#~ msgstr "(S) 2003, Kontact tuzuvchilari"
-
-#, fuzzy
-#~| msgid "Configure Kontact..."
-#~ msgctxt "@item:intext"
-#~ msgid "Configure Kontact as Groupware Client"
-#~ msgstr "Kontact moslamasi"
-
-#, fuzzy
-#~| msgid "(C) 2001-2004 The Kontact developers"
-#~ msgid "(C) 2001-2009 The Kontact developers"
-#~ msgstr "(C) 2001-2004, Kontact tuzuvchilari"
-
-#~ msgid "(c) 2003 - 2004 Tobias Koenig"
-#~ msgstr "(C) 2003 - 2004, Tobias Kyonik (Tobias Koenig)"
-
-#~ msgid "(c) 2004-2005 The KDE PIM Team"
-#~ msgstr "(C) 2004-2005, KDE PIM jamoasi"
-
-#~ msgctxt "prefix for local folders"
-#~ msgid "Local"
-#~ msgstr "Lokal"
-
-#~ msgid "Summary"
-#~ msgstr "Hisobot"
-
-#~ msgid "kontactconfig"
-#~ msgstr "kontactconfig"
-
-#, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
-#~ msgid " days"
-#~ msgstr "1 kunda"
-
-#, fuzzy
-#~ msgid "Rename"
-#~ msgstr "Nomini oʻzgartirish"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show &anniveraries"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "New Message..."
-#~ msgid "New SMS..."
-#~ msgstr "Yangi xabar"
-
-#~ msgid "URL:"
-#~ msgstr "URL:"
-
-#~ msgid "Computers"
-#~ msgstr "Kompyuter"
-
-#~ msgid "Misc"
-#~ msgstr "Har xil"
-
-#~ msgid "All"
-#~ msgstr "Hammasi"
-
-#~ msgid "Selected"
-#~ msgstr "Tanlangan"
-
-#~ msgid "kcmkontactknt"
-#~ msgstr "kcmkontactknt"
-
-#~ msgid "Weather Information"
-#~ msgstr "Ob-havo"
-
-#~ msgid "Wind Speed"
-#~ msgstr "Shamol tezligi"
-
-#~ msgid "Rel. Humidity"
-#~ msgstr "Nisb. namlik"
-
-#~ msgid "View Weather Report for Station"
-#~ msgstr "Ob-havo haqida hisobotni koʻrish"
-
-#~ msgid "Unknown"
-#~ msgstr "Nomaʼlum"
-
-#, fuzzy
-#~ msgid "To-do's / Special Dates"
-#~ msgstr "Maxsus kunlar"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgctxt "@label the appointment is today"
-#~ msgid "Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Tomorrow"
-#~ msgctxt "@label the appointment is tomorrow"
-#~ msgid "Tomorrow"
-#~ msgstr "Ertaga"
-
-#, fuzzy
-#~| msgid "Show anniversaries"
-#~ msgid "Show Anniversaries from Contact List"
-#~ msgstr "Yilliklarni koʻrsatish"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgid "Today only"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "No to-dos pending"
-#~ msgid "To-dos ending today"
-#~ msgstr "Hech qanday vazifa rejalashtirilmagan"
-
-#~ msgid "Five days"
-#~ msgstr "Besh kun"
-
-#~ msgid "One week"
-#~ msgstr "Bir hafta"
-
-#~ msgid "One month"
-#~ msgstr "Bir oy"
-
-#, fuzzy
-#~ msgid "Ending to-dos"
-#~ msgstr "Vazifalar"
-
-#, fuzzy
-#~| msgid "Today"
-#~ msgid "&Today"
-#~ msgstr "Bugun"
-
-#, fuzzy
-#~| msgid "Icon Size"
-#~ msgctxt "@title:menu"
-#~ msgid "Icon Size"
-#~ msgstr "Nishonchaning oʻlchami"
-
-#, fuzzy
-#~| msgid "Large"
-#~ msgctxt "@action:inmenu change to large icons"
-#~ msgid "Large"
-#~ msgstr "Katta"
-
-#, fuzzy
-#~| msgid "Small"
-#~ msgctxt "@action:inmenu change to small icons"
-#~ msgid "Small"
-#~ msgstr "Kichik"
-
-#, fuzzy
-#~| msgid "Icon Size"
-#~ msgid "Synchronize"
-#~ msgstr "Nishonchaning oʻlchami"
-
-#~ msgid "Name"
-#~ msgstr "Nomi"
-
-#~ msgid "&Refresh Summary View..."
-#~ msgstr "Hisobot koʻrinishini &yangilash"
-
-#~ msgid "Appointments"
-#~ msgstr "Uchrashuvlar"
-
-#~ msgid "KPilot Information"
-#~ msgstr "KPilot haqida maʼlumot"
-
-#~ msgid "Project Leader"
-#~ msgstr "Loyiha boshligʻi"
-
-#~ msgid "No information available"
-#~ msgstr "Hech qanday maʼlumot yoʻq"
-
-#~ msgid "<i>User:</i>"
-#~ msgstr "<i>Foydalanuvchi:</i>"
-
-#~ msgid "<i>Device:</i>"
-#~ msgstr "<i>Uskuna:</i>"
-
-#~ msgid "<i>Status:</i>"
-#~ msgstr "<i>Holati:</i>"
-
-#~ msgid "unknown"
-#~ msgstr "nomaʼlum"
+"Yon panel yaşirilgan. %1 tugmasi yordamida yon panelni qayta körsating."
