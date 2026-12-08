@@ -400,7 +400,7 @@ void MainWindow::slotFullScreen(bool t)
 
 KontactInterface::Plugin *MainWindow::pluginFromName(const QString &identifier) const
 {
-    auto hasIdentifier = [&](KontactInterface::Plugin *plugin) {
+    const auto hasIdentifier = [&](KontactInterface::Plugin *plugin) {
         return plugin->identifier() == identifier;
     };
     const auto it = std::find_if(mPlugins.constBegin(), mPlugins.constEnd(), hasIdentifier);
@@ -507,7 +507,7 @@ void MainWindow::updateShortcuts()
 
 bool MainWindow::removePlugin(const QString &pluginName)
 {
-    auto hasIdentifier = [&](KontactInterface::Plugin *plugin) {
+    const auto hasIdentifier = [&](KontactInterface::Plugin *plugin) {
         return plugin->identifier() == pluginName;
     };
     const auto it = std::find_if(mPlugins.begin(), mPlugins.end(), hasIdentifier);
@@ -812,7 +812,7 @@ void MainWindow::slotPreferences()
         // Add the main contact KCM which is not associated with a specific plugin
         dlg->addModule(KPluginMetaData(u"pim6/kcms/kontact/kcm_kontact"_s));
 
-        auto sortByWeight = [](const KPluginMetaData &m1, const KPluginMetaData &m2) {
+        const auto sortByWeight = [](const KPluginMetaData &m1, const KPluginMetaData &m2) {
             return m1.rawData().value(u"X-KDE-Weight"_s).toInt() < m2.rawData().value(u"X-KDE-Weight"_s).toInt();
         };
         std::sort(mPluginMetaData.begin(), mPluginMetaData.end(), sortByWeight);

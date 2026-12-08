@@ -188,7 +188,7 @@ void KontactKCMultiDialogPrivate::_k_clientChanged()
         }
     }
 
-    auto buttons = activeModule ? activeModule->buttons() : KCModule::NoAdditionalButton;
+    const auto buttons = activeModule ? activeModule->buttons() : KCModule::NoAdditionalButton;
 
     QPushButton *resetButton = q->buttonBox()->button(QDialogButtonBox::Reset);
     if (resetButton) {
