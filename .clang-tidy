@@ -64,7 +64,7 @@ Checks: -*,
 #                  misc-*,
 #                  performance-*,
 #                  readability-*,
-HeaderFilterRegex: '/src/'
+HeaderFilterRegex: '/kontact/src/'
 CheckOptions:
     - key: bugprone-assert-side-effects.AssertMacros
       value: 'Q_ASSERT;QVERIFY;QCOMPARE;AKVERIFY'
