@@ -57,7 +57,6 @@ target_link_libraries(
         KF6::I18n
         KF6::KIOWidgets
         KPim6::KontactInterface
-        KF6::GuiAddons
         KPim6::Libkdepim
         KPim6::PimCommon
         KPim6::GrantleeTheme
@@ -139,7 +138,6 @@ target_link_libraries(
     KF6::KCMUtils
     KPim6::Libkdepim
     kontactprivate
-    KF6::KIOWidgets
     KPim6::KontactInterface
 )
 
