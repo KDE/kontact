@@ -1,13 +1,13 @@
-set(PIM_VERSION "6.9.0")
+set(PIM_VERSION "6.9.1")
 cmake_minimum_required(VERSION 3.29)
 project(kontact VERSION ${PIM_VERSION})
-set(RELEASE_SERVICE_VERSION "26.12.0")
+set(RELEASE_SERVICE_VERSION "26.12.1")
 
 # Use true if stable version => we will check specific version
 set(KONTACT_STABLE_VERSION true)
 
 # Update it for each release
-set(KONTACT_RELEASE_VERSION_DATE "26.12.10") # yy.MM.dd
+set(KONTACT_RELEASE_VERSION_DATE "27.01.10") # yy.MM.dd
 
 set(KF_MIN_VERSION "6.30.0")
 set(QT_REQUIRED_VERSION "6.9.0")
