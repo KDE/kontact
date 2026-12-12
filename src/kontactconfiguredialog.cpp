@@ -11,12 +11,13 @@
 #include <QDBusInterface>
 #include <QDBusReply>
 #include <QPushButton>
+using namespace Qt::Literals::StringLiterals;
 using namespace Qt::StringLiterals;
 
 using namespace Kontact;
 namespace
 {
-const char myKontactConfigureDialogConfigGroupName[] = "KontactConfigureDialog";
+constexpr auto myKontactConfigureDialogConfigGroupName = "KontactConfigureDialog"_L1;
 }
 KontactConfigureDialog::KontactConfigureDialog(QWidget *parent)
     : KontactSettingsDialog(parent)
@@ -28,7 +29,7 @@ KontactConfigureDialog::KontactConfigureDialog(QWidget *parent)
 
 KontactConfigureDialog::~KontactConfigureDialog()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myKontactConfigureDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myKontactConfigureDialogConfigGroupName);
     group.writeEntry("width", width());
     group.writeEntry("height", height());
 }
@@ -61,7 +62,7 @@ void KontactConfigureDialog::slotOk()
 
 QSize KontactConfigureDialog::sizeHint() const
 {
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myKontactConfigureDialogConfigGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myKontactConfigureDialogConfigGroupName);
     const int width = group.readEntry("width", 800);
     const int height = group.readEntry("height", 600);
     return QSize(width, height);
