@@ -1,5 +1,5 @@
 set(PIM_VERSION "6.9.40")
-cmake_minimum_required(VERSION 3.29)
+cmake_minimum_required(VERSION 3.30)
 project(kontact VERSION ${PIM_VERSION})
 set(RELEASE_SERVICE_VERSION "27.03.40")
 
