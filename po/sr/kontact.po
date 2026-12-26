@@ -402,7 +402,7 @@ msgstr "Свен Липкен"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Zack Rusin"
-msgstr "Зaк Расин"
+msgstr "Зак Расин"
 
 #: src/main.cpp:175
 #, kde-format
