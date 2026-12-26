@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kontact\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-22 00:51+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -37,7 +37,7 @@ msgstr "viesturs.zarins@mi.lu.lv, toms.trasuns@posteo.net"
 #: src/about/introduction_kontact.html:18
 #, kde-format
 msgid "Welcome to Kontact %1"
-msgstr "Laipni lūgti „Kontact %1“"
+msgstr "Laipni lūdzam „Kontact %1“"
 
 #: src/about/introduction_kontact.html:19
 msgid ""
@@ -596,25 +596,21 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Cornelius Schumacher"
 
 #, fuzzy
-#~| msgid "KDE Kontact"
 #~ msgctxt "@title"
 #~ msgid "KDE Kontact"
 #~ msgstr "KDE Kontact"
 
 #, fuzzy
-#~| msgid "(c), 2003 Cornelius Schumacher"
 #~ msgctxt "@info:credit"
 #~ msgid "(c), 2003 Cornelius Schumacher"
 #~ msgstr "(c), 2003 Cornelius Schumacher"
 
 #, fuzzy
-#~| msgid "Tobias Koenig"
 #~ msgctxt "@info:credit"
 #~ msgid "Tobias Koenig"
 #~ msgstr "Tobias Koenig"
 
 #, fuzzy
-#~| msgid "About Kontact"
 #~ msgctxt "@title:window"
 #~ msgid "About Kontact"
 #~ msgstr "Par Kontact"
@@ -667,7 +663,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "&Konfigurēt kopsavilkuma skatu"
 
 #, fuzzy
-#~| msgid "&Configure Summary View..."
 #~ msgid "Configure the summary view"
 #~ msgstr "&Konfigurēt kopsavilkuma skatu"
 
@@ -678,7 +673,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Ko tālāk?"
 
 #, fuzzy
-#~| msgid "Synchronize All"
 #~ msgid "Sync All"
 #~ msgstr "Sinhronizēt visu"
 
@@ -697,7 +691,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Kontact kopsavilkuma skats"
 
 #, fuzzy
-#~| msgid "(c) 2003-2004 The Kontact developers"
 #~ msgid "(c) 2003-2016 The Kontact developers"
 #~ msgstr "(c) 2003-2004 Kontact izstrādātāji"
 
@@ -705,9 +698,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Sven Lueppken"
 
 #, fuzzy
-#~| msgid ""
-#~| "<h2 style='text-align:center; margin-top: 0px; margin-bottom: 0px'>%1</"
-#~| "h2>"
 #~ msgctxt "@item"
 #~ msgid ""
 #~ "<h2 style='text-align:center; margin-top: 0px; margin-bottom: 0px'>%1</h2>"
@@ -715,30 +705,16 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "<h2 style='text-align:center; margin-top: 0px; margin-bottom: 0px'>%1</h2>"
 
 #, fuzzy
-#~| msgid "KDE Kontact"
 #~ msgctxt "@item:intext"
 #~ msgid "KDE Kontact"
 #~ msgstr "KDE Kontact"
 
 #, fuzzy
-#~| msgid "Get Organized!"
 #~ msgctxt "@item:intext"
 #~ msgid "Get Organized!"
 #~ msgstr "Kļūsti organizēts!"
 
 #, fuzzy
-#~| msgid ""
-#~| "<h2 style='text-align:center; margin-top: 0px;'>Welcome to Kontact %1</"
-#~| "h2><p align=\"center\">%2</p><table align=\"center\"><tr><td><a href="
-#~| "\"%3\"><img width=\"%4\" height=\"%5\" src=\"%6\" /></a></td><td><a href="
-#~| "\"%7\">%8</a><br /><span id=\"subtext\"><nobr>%9</nobr></span></td></"
-#~| "tr><tr><td><a href=\"%10\"><img width=\"%11\" height=\"%12\" src="
-#~| "\"%13\" /></a></td><td><a href=\"%14\">%15</a><br /><span id=\"subtext"
-#~| "\"><nobr>%16</nobr></span></td></tr><tr><td><a href=\"%17\"><img width="
-#~| "\"%18\" height=\"%19\" src=\"%20\" /></a></td><td><a href=\"%21\">%22</"
-#~| "a><br /><span id=\"subtext\"><nobr>%23</nobr></span></td></tr></table><p "
-#~| "style=\"margin-bottom: 0px\"> <a href=\"%24\">Skip this introduction</"
-#~| "a></p>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "<h2 style='text-align:center; margin-top: 0px;'>Welcome to Kontact %1</"
@@ -764,31 +740,26 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "\"margin-bottom: 0px\"> <a href=\"%24\">Izlaist šo ievadu</a></p>"
 
 #, fuzzy
-#~| msgid "&Tip of the Day"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Tip of the Day"
 #~ msgstr "&Dienas padoms"
 
 #, fuzzy
-#~| msgid "New Feed..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Feed..."
 #~ msgstr "Jauna barotne..."
 
 #, fuzzy
-#~| msgid "New Contact..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Contact..."
 #~ msgstr "Jauns kontakts..."
 
 #, fuzzy
-#~| msgid "New Contact..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Contact Group..."
 #~ msgstr "Jauns kontakts..."
 
 #, fuzzy
-#~| msgid "Synchronize Contacts"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Contacts"
 #~ msgstr "Sinhronizēt kontaktus"
@@ -800,7 +771,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Pasta kopsavilkuma konfigurēšanas logs"
 
 #, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
 #~ msgid "Copyright © 2004–2010 Tobias Koenig"
 #~ msgstr "(c) 2004 Tobias Koenig"
 
@@ -808,19 +778,16 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt mapju pilnu ceļu"
 
 #, fuzzy
-#~| msgid "Show full path for folders"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Show full path for each folder"
 #~ msgstr "Rādīt mapju pilnu ceļu"
 
 #, fuzzy
-#~| msgid "New Message..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Message..."
 #~ msgstr "Jauna vēstule"
 
 #, fuzzy
-#~| msgid "Send &Mail"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Mail"
 #~ msgstr "Sūtīt &pastu"
@@ -842,63 +809,52 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Atvērt mapi: \"%1\""
 
 #, fuzzy
-#~| msgid "kcmsdsummary"
 #~ msgid "kcmknotessummary"
 #~ msgstr "kcmsdsummary"
 
 #, fuzzy
-#~| msgid "Mail Summary Configuration Dialog"
 #~ msgid "Notes Summary Configuration Dialog"
 #~ msgstr "Pasta kopsavilkuma konfigurēšanas logs"
 
 #, fuzzy
-#~| msgid "Current Maintainer"
 #~ msgid "Laurent Montel"
 #~ msgstr "Pašreizējais uzturētājs"
 
 #, fuzzy
-#~| msgid "&New"
 #~ msgctxt "@action:inmenu create new popup note"
 #~ msgid "&New"
 #~ msgstr "Jau&ns"
 
 #, fuzzy
-#~| msgid "Edit..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Edit..."
 #~ msgstr "Rediģēt..."
 
 #, fuzzy
-#~| msgid "Rename..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Rename..."
 #~ msgstr "Pārdēvēt..."
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Delete"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgid "Print Selected Notes..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Print Selected Notes..."
 #~ msgstr "Izdrukāt izvēlētās piezīmes..."
 
 #, fuzzy
-#~| msgid "Print Selected Notes..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Print Preview Selected Notes..."
 #~ msgstr "Izdrukāt izvēlētās piezīmes..."
 
 #, fuzzy
-#~| msgid "Print Selected Notes..."
 #~ msgid "Preferences KNotes..."
 #~ msgstr "Izdrukāt izvēlētās piezīmes..."
 
 #, fuzzy
-#~| msgid "To print notes, first select the notes to print from the list."
 #~ msgctxt "@info"
 #~ msgid "To print notes, first select the notes to print from the list."
 #~ msgstr ""
@@ -906,14 +862,11 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "piezīmes drukāt."
 
 #, fuzzy
-#~| msgid "Print Popup Notes"
 #~ msgctxt "@title:window"
 #~ msgid "Print Popup Notes"
 #~ msgstr "Izdrukāt piezīmjlapiņas"
 
 #, fuzzy
-#~| msgid "Do you really want to delete this note?"
-#~| msgid_plural "Do you really want to delete these %1 notes?"
 #~ msgctxt "@info"
 #~ msgid "Do you really want to delete this note?"
 #~ msgid_plural "Do you really want to delete these %1 notes?"
@@ -922,30 +875,25 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr[2] "Vai tiešām vēlaties dzēst šīs %1 piezīmju?"
 
 #, fuzzy
-#~| msgid "Confirm Delete"
 #~ msgctxt "@title:window"
 #~ msgid "Confirm Delete"
 #~ msgstr "Apstiprināt dzēšanu"
 
 #, fuzzy
-#~| msgid "Read Popup Note: \"%1\""
 #~ msgctxt "@title:window"
 #~ msgid "Rename Popup Note"
 #~ msgstr "Izlasīt piezīmjlapiņu: \"%1\""
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "@label:textbox"
 #~ msgid "New Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "New Popup Note..."
 #~ msgid "Show Note..."
 #~ msgstr "Jauna piezīmjlapiņa..."
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgid "Settings"
 #~ msgstr "Ie&statījumi"
 
@@ -953,82 +901,66 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "R&ediģēt"
 
 #, fuzzy
-#~| msgid "New Popup Note..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Popup Note..."
 #~ msgstr "Jauna piezīmjlapiņa..."
 
 #, fuzzy
-#~| msgid "KNotes"
 #~ msgctxt "@title"
 #~ msgid "KNotes"
 #~ msgstr "KNotes"
 
 #, fuzzy
-#~| msgid "Popup Notes"
 #~ msgctxt "@title"
 #~ msgid "Popup Notes"
 #~ msgstr "Piezīmjlapiņas"
 
 #, fuzzy
-#~| msgid "(c) 2004 Tobias Koenig"
 #~ msgctxt "@info:credit"
 #~ msgid "Copyright © 2003–2014 Kontact authors"
 #~ msgstr "(c) 2004 Tobias Koenig"
 
 #, fuzzy
-#~| msgid "Current Maintainer"
 #~ msgctxt "@info:credit"
 #~ msgid "Laurent Montel"
 #~ msgstr "Pašreizējais uzturētājs"
 
 #, fuzzy
-#~| msgid "Current Maintainer"
 #~ msgctxt "@info:credit"
 #~ msgid "Current Maintainer"
 #~ msgstr "Pašreizējais uzturētājs"
 
 #, fuzzy
-#~| msgid "Michael Brade"
 #~ msgctxt "@info:credit"
 #~ msgid "Michael Brade"
 #~ msgstr "Michael Brade"
 
 #, fuzzy
-#~| msgid "Current Maintainer"
 #~ msgctxt "@info:credit"
 #~ msgid "Previous Maintainer"
 #~ msgstr "Pašreizējais uzturētājs"
 
 #, fuzzy
-#~| msgid "Meeting"
 #~ msgctxt "@item"
 #~ msgid "Meeting"
 #~ msgstr "Tikšanās"
 
 #, fuzzy
-#~| msgid "Note: %1"
 #~ msgctxt "@item"
 #~ msgid "Note: %1"
 #~ msgstr "Piezīme: %1"
 
 #, fuzzy
-#~| msgid "New Note"
 #~ msgctxt "@item"
 #~ msgid "New Note"
 #~ msgstr "Jauna piezīme"
 
 #, fuzzy
-#~| msgid "Dropping multiple mails is not supported."
 #~ msgctxt "@info"
 #~ msgid "Dropping multiple mails is not supported."
 #~ msgstr "Vairāku vēstuļu nomešana nav atbalstīta."
 
 #, fuzzy
-#~| msgid ""
-#~| "From: %1\n"
-#~| "To: %2\n"
-#~| "Subject: %3"
 #~ msgctxt "@item"
 #~ msgid ""
 #~ "From: %1\n"
@@ -1040,36 +972,30 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "Temats: %3"
 
 #, fuzzy
-#~| msgid "Mail: %1"
 #~ msgctxt "@item"
 #~ msgid "Mail: %1"
 #~ msgstr "Pasts: %1"
 
 #, fuzzy
-#~| msgid "Synchronize Popup Notes"
 #~ msgctxt "@title:window"
 #~ msgid "Show Popup Note"
 #~ msgstr "Sinhronizēt piezīmjlapiņas"
 
 #, fuzzy
-#~| msgid "Edit Popup Note"
 #~ msgctxt "@title:window"
 #~ msgid "Edit Popup Note"
 #~ msgstr "Rediģēt piezīmjlapiņu"
 
 #, fuzzy
-#~| msgid "Name:"
 #~ msgctxt "@label popup note name"
 #~ msgid "Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgid "Print Selected Notes..."
 #~ msgid "Search notes..."
 #~ msgstr "Izdrukāt izvēlētās piezīmes..."
 
 #, fuzzy
-#~| msgid "Print Selected Notes..."
 #~ msgid "Search notes...<%1>"
 #~ msgstr "Izdrukāt izvēlētās piezīmes..."
 
@@ -1077,12 +1003,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Piezīmjlapiņas"
 
 #, fuzzy
-#~| msgid "New Popup Note..."
 #~ msgid "Modify Note..."
 #~ msgstr "Jauna piezīmjlapiņa..."
 
 #, fuzzy
-#~| msgid "Delete Feed"
 #~ msgid "Delete Note..."
 #~ msgstr "Dzēst barotni"
 
@@ -1099,8 +1023,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "&Tikai šodien"
 
 #, fuzzy
-#~| msgid "No upcoming events starting within the next day"
-#~| msgid_plural "No upcoming events starting within the next %1 days"
 #~ msgid "Show events starting within the next month"
 #~ msgstr "Nākamajā %1 dienā nav neviena notikuma"
 
@@ -1127,10 +1049,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "dzimšanas dienu resurss"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include birthdays from your calendar in the "
-#~| "upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include birthdays from your calendar in the "
 #~ "upcoming events summary. This option is only available if you are using "
@@ -1149,10 +1067,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "Rādīt gadadienas no jūsu kalendāra, kad izmanto dzimšanas dienu resursu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include anniversaries from your calendar in the "
-#~| "Upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include anniversaries from your calendar in the "
 #~ "upcoming events summary. This option is only available if you are using "
@@ -1166,12 +1080,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt &gadadienas"
 
 #, fuzzy
-#~| msgid "News Feed Settings"
 #~ msgid "Groupware Settings"
 #~ msgstr "Ziņu barotņu iestatījumi"
 
 #, fuzzy
-#~| msgid "Show Text Only"
 #~ msgid "Show &my events only"
 #~ msgstr "Rādīt tikai tekstu"
 
@@ -1194,19 +1106,16 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rediģēt notikumu: \"%1\""
 
 #, fuzzy
-#~| msgid "New Journal..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Journal..."
 #~ msgstr "Jauna dienasgrāmata..."
 
 #, fuzzy
-#~| msgid "Synchronize Journal"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Journal"
 #~ msgstr "Sinhronizēt dienasgrāmatu"
 
 #, fuzzy
-#~| msgid "Synchronize Journal"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware journal"
 #~ msgstr "Sinhronizēt dienasgrāmatu"
@@ -1224,19 +1133,16 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Darāmo darbu konfigurēšanas logs"
 
 #, fuzzy
-#~| msgid "New Event..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Event..."
 #~ msgstr "Jauns notikums..."
 
 #, fuzzy
-#~| msgid "Synchronize Calendar"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Calendar"
 #~ msgstr "Sinhronizēt kalendāru"
 
 #, fuzzy
-#~| msgid "Synchronize Calendar"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware calendar"
 #~ msgstr "Sinhronizēt kalendāru"
@@ -1259,8 +1165,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "tūlīt"
 
 #, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
 #~ msgid "all day"
 #~ msgstr " diena"
 
@@ -1269,25 +1173,21 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "%1 - %2"
 
 #, fuzzy
-#~| msgid "Note: %1"
 #~ msgctxt "next occurrence"
 #~ msgid "Next: %1"
 #~ msgstr "Piezīme: %1"
 
 #, fuzzy
-#~| msgid "New To-do..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New To-do..."
 #~ msgstr "Jauns darbs..."
 
 #, fuzzy
-#~| msgid "Sync To-do List"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync To-do List"
 #~ msgstr "Sinhronizēt darbu sarakstu"
 
 #, fuzzy
-#~| msgid "Synchronize Popup Notes"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware to-do list"
 #~ msgstr "Sinhronizēt piezīmjlapiņas"
@@ -1299,23 +1199,18 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt darbus, kas jāpabeidz"
 
 #, fuzzy
-#~| msgid "Show To-dos Due"
 #~ msgid "Show To-dos due today only"
 #~ msgstr "Rādīt darbus, kas jāpabeidz"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that are 100% complete."
 #~ msgid "Check this box if you want to see To-dos due on this date only."
 #~ msgstr "Atzīmējiet šo, lai slēptu darbus, kas ir 100% pabeigti."
 
 #, fuzzy
-#~| msgid "No pending to-dos due within the next day"
-#~| msgid_plural "No pending to-dos due within the next %1 days"
 #~ msgid "Show To-dos due within the next month"
 #~ msgstr "Nākamajā %1 dienā nav jāpabeidz neviens darbs"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that do not have a due date set"
 #~ msgid ""
 #~ "Check this box if you want to see To-dos that are due sometime during the "
 #~ "next 31 days."
@@ -1325,12 +1220,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Slēpt šāda tipa darbus"
 
 #, fuzzy
-#~| msgid "Completed to-dos"
 #~ msgid "Hide completed To-dos"
 #~ msgstr "Pabeigtie darbi"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that are 100% complete."
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that have already been "
 #~ "completed."
@@ -1346,15 +1239,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "&Nesākti (sākšanas laiks ir nākotnē)"
 
 #, fuzzy
-#~| msgctxt "the to-do is in-progress"
-#~| msgid "in-progress "
 #~ msgid "Hide in-progress To-dos"
 #~ msgstr "procesā "
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to hide to-dos that have been started but are not "
-#~| "complete yet"
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that have been started "
 #~ "but are not yet completed."
@@ -1365,14 +1253,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "&Procesā (sākti, bet nav pabeigti)"
 
 #, fuzzy
-#~| msgid "Overdue to-dos"
 #~ msgid "Hide overdue To-dos"
 #~ msgstr "Iekavētie darbi"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to hide to-dos that have been started but are not "
-#~| "complete yet"
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that are past their due "
 #~ "date but have not yet been completed."
@@ -1383,7 +1267,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "&Kavējas (nav pabeigti un pārsniedz termiņu)"
 
 #, fuzzy
-#~| msgid "Show To-dos"
 #~ msgid "Show &my To-dos only"
 #~ msgstr "Rādīt darbus"
 
@@ -1463,13 +1346,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt īpašos datumus sākot no"
 
 #, fuzzy
-#~| msgid "Show special occasions from calendar"
 #~ msgid "Show special occasions for today only"
 #~ msgstr "Rādīt īpašos notikumus no kalendāra"
 
 #, fuzzy
-#~| msgid "No upcoming events starting within the next day"
-#~| msgid_plural "No upcoming events starting within the next %1 days"
 #~ msgid "Show special occasions starting within the next month"
 #~ msgstr "Nākamajā %1 dienā nav neviena notikuma"
 
@@ -1477,15 +1357,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt šos īpašos datumus no jūsu kalendāra"
 
 #, fuzzy
-#~| msgid "Show holidays from calendar"
 #~ msgid "Show birthdays from your calendar"
 #~ msgstr "Rādīt brīvdienas no kalendāra"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include birthdays from your calendar in the "
-#~| "upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include birthdays from your calendar in the "
 #~ "upcoming special occasions summary. Typically, these are events with the "
@@ -1496,15 +1371,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "izmantojiet dzimšanas dienu resursu."
 
 #, fuzzy
-#~| msgid "Show anniversaries from KAddressBook"
 #~ msgid "Show anniversaries from your calendar"
 #~ msgstr "Rādīt gadadienas no KAdressBook"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include anniversaries from your calendar in the "
-#~| "Upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include anniversaries from your calendar in the "
 #~ "upcoming special occasions summary. Typically, these are events with the "
@@ -1515,15 +1385,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "dzimšanas dienu resursu."
 
 #, fuzzy
-#~| msgid "Show holidays from calendar"
 #~ msgid "Show holidays from your calendar"
 #~ msgstr "Rādīt brīvdienas no kalendāra"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include birthdays from your calendar in the "
-#~| "upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include holidays from your calendar in the upcoming "
 #~ "special occasions summary. These are events from your configured holiday "
@@ -1534,7 +1399,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "izmantojiet dzimšanas dienu resursu."
 
 #, fuzzy
-#~| msgid "Show special occasions from calendar"
 #~ msgid "Show special occasions from your calendar"
 #~ msgstr "Rādīt īpašos notikumus no kalendāra"
 
@@ -1545,15 +1409,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt šos kontaktu saraksta īpašos datumus"
 
 #, fuzzy
-#~| msgid "Show birthdays from KAddressBook"
 #~ msgid "Show birthdays from your address book"
 #~ msgstr "Rādīt dzimšanas dienas no KAdressBook"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include birthdays from your calendar in the "
-#~| "upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include birthdays from your address book in the "
 #~ "upcoming special occasions summary."
@@ -1566,15 +1425,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt &dzimšanas dienas"
 
 #, fuzzy
-#~| msgid "Show anniversaries from KAddressBook"
 #~ msgid "Show anniversaries from your address book"
 #~ msgstr "Rādīt gadadienas no KAdressBook"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include anniversaries from your calendar in the "
-#~| "Upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include anniversaries from your address book in the "
 #~ "upcoming special occasions summary."
@@ -1640,55 +1494,46 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Pašreizējais uzturētājs"
 
 #, fuzzy
-#~| msgid "New KJots Page"
 #~ msgctxt "@action:inmenu"
 #~ msgid "New KJots Page"
 #~ msgstr "Jauna KJots lapa"
 
 #, fuzzy
-#~| msgid "New KJots Book"
 #~ msgctxt "@action:inmenu"
 #~ msgid "New KJots Book"
 #~ msgstr "Jauna KJots grāmata"
 
 #, fuzzy
-#~| msgid "Synchronize Contacts"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware contacts"
 #~ msgstr "Sinhronizēt kontaktus"
 
 #, fuzzy
-#~| msgid "Synchronize Journal"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware mail"
 #~ msgstr "Sinhronizēt dienasgrāmatu"
 
 #, fuzzy
-#~| msgid "New Article..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Article..."
 #~ msgstr "Jauns raksts..."
 
 #, fuzzy
-#~| msgid "Edit Popup Note"
 #~ msgctxt "@info:status"
 #~ msgid "Edit popup note"
 #~ msgstr "Rediģēt piezīmjlapiņu"
 
 #, fuzzy
-#~| msgid "Read Popup Note: \"%1\""
 #~ msgctxt "@info:status"
 #~ msgid "Rename popup note"
 #~ msgstr "Izlasīt piezīmjlapiņu: \"%1\""
 
 #, fuzzy
-#~| msgid "&Delete Appointment"
 #~ msgctxt "@info:status"
 #~ msgid "Delete popup note"
 #~ msgstr "&Dzēst tikšanos"
 
 #, fuzzy
-#~| msgid "Print Popup Notes"
 #~ msgctxt "@info:status"
 #~ msgid "Print popup note"
 #~ msgstr "Izdrukāt piezīmjlapiņas"
@@ -1700,7 +1545,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "kcmtodosummary"
 
 #, fuzzy
-#~| msgid "New Task"
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Task"
 #~ msgstr "Jauns darbs"
@@ -1747,8 +1591,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "sākas šodien"
 
 #, fuzzy
-#~| msgctxt "to-do ends today"
-#~| msgid "ends today"
 #~ msgctxt "to-do due today"
 #~ msgid "due today"
 #~ msgstr "sākas šodien"
@@ -1777,7 +1619,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt atgādinājuma ikonu"
 
 #, fuzzy
-#~| msgid "Underline links"
 #~ msgid "Underline links in descriptions"
 #~ msgstr "Pasvītrot saites"
 
@@ -1785,22 +1626,18 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Pasvītrot saites"
 
 #, fuzzy
-#~| msgid "Show to-dos in planner"
 #~ msgid "Show to-dos in the summary"
 #~ msgstr "Rādīt darbus plānotājā"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that are 100% complete."
 #~ msgid "Check this box if you want to see to-dos in the summary."
 #~ msgstr "Atzīmējiet šo, lai slēptu darbus, kas ir 100% pabeigti."
 
 #, fuzzy
-#~| msgid "Show to-dos in planner"
 #~ msgid "Show To-dos in planner"
 #~ msgstr "Rādīt darbus plānotājā"
 
 #, fuzzy
-#~| msgid "Show special dates in planner"
 #~ msgid "Show special dates in the summary"
 #~ msgstr "Rādīt īpašos datumus plānotājā"
 
@@ -1808,7 +1645,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt īpašos datumus plānotājā"
 
 #, fuzzy
-#~| msgid "Show Calendar Days"
 #~ msgid "Show Calendar Events"
 #~ msgstr "Rādīt kalendāra dienas"
 
@@ -1816,39 +1652,30 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Darbi"
 
 #, fuzzy
-#~| msgid "Completed to-dos"
 #~ msgid "Hide completed to-dos"
 #~ msgstr "Pabeigtie darbi"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that are 100% complete."
 #~ msgid ""
 #~ "Check this box if you do not want to see to-dos that have already been "
 #~ "completed."
 #~ msgstr "Atzīmējiet šo, lai slēptu darbus, kas ir 100% pabeigti."
 
 #, fuzzy
-#~| msgid "Starting to-dos"
 #~ msgid "Hide unstarted to-dos"
 #~ msgstr "Sākamie darbi"
 
 #, fuzzy
-#~| msgid "Check this box to hide to-dos that are 100% complete."
 #~ msgid ""
 #~ "Check this box if you do not want to see to-dos with a start date in the "
 #~ "future."
 #~ msgstr "Atzīmējiet šo, lai slēptu darbus, kas ir 100% pabeigti."
 
 #, fuzzy
-#~| msgctxt "the to-do is in-progress"
-#~| msgid "in-progress "
 #~ msgid "Hide in-progress to-dos"
 #~ msgstr "procesā "
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to hide to-dos that have been started but are not "
-#~| "complete yet"
 #~ msgid ""
 #~ "Check this box if you do not want to see to-dos that have been started "
 #~ "but are not yet completed."
@@ -1856,14 +1683,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ "Atzīmējiet šo, lai slēptu darbus, kas ir iesākti, bet vēl nav pabeigti."
 
 #, fuzzy
-#~| msgid "Overdue to-dos"
 #~ msgid "Hide overdue to-dos"
 #~ msgstr "Iekavētie darbi"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to hide to-dos that have been started but are not "
-#~| "complete yet"
 #~ msgid ""
 #~ "Check this box if you do not want to see to-dos that are past their due "
 #~ "date but have not yet been completed."
@@ -1877,20 +1700,14 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Rādīt šos īpašos datumus"
 
 #, fuzzy
-#~| msgid "Show birthdays from KAddressBook"
 #~ msgid "Show birthdays from address book"
 #~ msgstr "Rādīt dzimšanas dienas no KAdressBook"
 
 #, fuzzy
-#~| msgid "Show anniversaries from KAddressBook"
 #~ msgid "Show anniversaries from address book"
 #~ msgstr "Rādīt gadadienas no KAdressBook"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this option to include birthdays from your calendar in the "
-#~| "upcoming Events summary. This option is only available if you are using "
-#~| "the Birthdays resource in your calendar."
 #~ msgid ""
 #~ "Enable this option to include holidays from your calendar in the planner "
 #~ "summary. These are events from your configured holiday region, or events "
@@ -1916,12 +1733,10 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Aktīvais kalendārs"
 
 #, fuzzy
-#~| msgid "Calendar"
 #~ msgid "Default Calendar"
 #~ msgstr "Kalendārs"
 
 #, fuzzy
-#~| msgid "Birthday"
 #~ msgid "Birthdays"
 #~ msgstr "Dzimšanas diena"
 
@@ -1932,13 +1747,11 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "Nav nevienas piezīmes"
 
 #, fuzzy
-#~| msgid "Synchronize Popup Notes"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Popup Notes"
 #~ msgstr "Sinhronizēt piezīmjlapiņas"
 
 #, fuzzy
-#~| msgid "Synchronize Popup Notes"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware notes"
 #~ msgstr "Sinhronizēt piezīmjlapiņas"
@@ -1947,7 +1760,6 @@ msgstr "Sānu josla ir paslēpta. Lai to atkal parādītu, nospiediet taustiņu 
 #~ msgstr "(c) 2003 Kontact izstrādātāji"
 
 #, fuzzy
-#~| msgid "Configure Kontact as Groupware Client"
 #~ msgctxt "@item:intext"
 #~ msgid "Configure Kontact as Groupware Client"
 #~ msgstr "Konfigurēt Kontact kā grupdarba klientu"
