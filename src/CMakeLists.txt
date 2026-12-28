@@ -103,6 +103,7 @@ target_sources(
     PRIVATE
         main.cpp
         kontact_debug.cpp
+        ${kontact_bin_SRCS}
 )
 
 set_target_properties(
