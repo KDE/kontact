@@ -87,6 +87,17 @@ file(GLOB icons "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-kontact.png")
 ecm_add_app_icon(kontact_bin_SRCS ICONS ${icons})
 
 add_executable(kontact_bin)
+if(APPLE)
+    set_target_properties(
+        kontact_bin
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "Kontact"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.kontact"
+    )
+endif()
+
 target_sources(
     kontact_bin
     PRIVATE
