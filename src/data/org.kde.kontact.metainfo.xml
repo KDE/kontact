@@ -346,7 +346,7 @@
       <li xml:lang="sv">Korganizer: En kalender- och schemaläggningskomponent i Kontact, som kan arbeta med NextCloud, Kolab, Google kalender och andra kalendertjänster.</li>
       <li xml:lang="tr">KOrganizer — takvim ve ajanda bileşeni. NextCloud, Kolab, Google Takvim ve daha birçok takvim hizmeti ile çalışabilir.</li>
       <li xml:lang="uk">KOrganizer — компонента для роботи з календарем і планування Kontact, який здатен працювати із NextCloud, Kolab, Календарем Google та іншими службами роботи з календарями у інтернеті.</li>
-      <li xml:lang="uz">KOrganizer — NextCloud, Kolab, Google Calendar va boqsa taqvim xizmatlari bilan işlay oladigan Kontact-ning taqvim va rejalaştiriş komponenti.</li>
+      <li xml:lang="uz">KOrganizer — NextCloud, Kolab, Google Calendar va boşqa taqvim xizmatlari bilan işlay oladigan Kontactning taqvim va rejalaştiriş komponenti.</li>
       <li xml:lang="zh-CN">KOrganizer - 一款日历和日程安排调度工具，支持 NextCloud、Kolab、Google Calendar 以及其他的日历服务。</li>
       <li xml:lang="zh-TW">KOrganizer - Kontact 中的行事曆與行程規劃元件，支援 NextCloud、Kolab、Google Calendar 及其他行事曆服務。</li>
       <li>KAddressBook - an easy to use contact management tool that can synchronize contacts with many popular services.</li>
@@ -651,7 +651,7 @@
       <caption xml:lang="sv">Håll reda på nyheter med Akregator, vår nyhetsläsare</caption>
       <caption xml:lang="tr">Haber okuyucumuz Akregator ile her zaman güncel kalın</caption>
       <caption xml:lang="uk">Залишайтеся на вістрі подій разом із Akregator, нашою програмою для читання новин</caption>
-      <caption xml:lang="uz">Yangiliklar öquvçimiz Akregator bilan sönqgi xabarlardan xabardor böling</caption>
+      <caption xml:lang="uz">Yangiliklar öquvçimiz Akregator bilan sönggi xabarlardan xabardor böling</caption>
       <caption xml:lang="zh-CN">Akregator，帮助您获取最新资讯的新闻阅读器</caption>
       <caption xml:lang="zh-TW">用 Akregator，我們的新聞閱讀器，來跟上最新的資訊</caption>
       <image type="source">https://kontact.kde.org/assets/img/appstream/kontact-akregator.png</image>
