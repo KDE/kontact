@@ -407,6 +407,7 @@ void KontactKCMultiDialog::slotHelpClicked()
         const KService::Ptr service = KService::serviceByDesktopName(u"khelpcenter"_s);
         if (service) {
             auto job = new KIO::ApplicationLauncherJob(service);
+            job->setUrls({docUrl});
             job->setUiDelegate(new KDialogJobUiDelegate(KJobUiDelegate::AutoHandlingEnabled, this));
             job->start();
         } else {
