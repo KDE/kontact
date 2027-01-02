@@ -158,7 +158,7 @@ int main(int argc, char **argv)
                      QLatin1StringView(version),
                      i18nc("@info/plain", "KDE personal information manager"),
                      KAboutLicense::GPL,
-                     i18nc("@info/plain", "Copyright © 2001–%1 Kontact authors", u"2026"_s),
+                     i18nc("@info/plain", "Copyright © 2001–%1 Kontact authors", u"2027"_s),
                      QString(),
                      u"https://userbase.kde.org/Kontact"_s);
 
